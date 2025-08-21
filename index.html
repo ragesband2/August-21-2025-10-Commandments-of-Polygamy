@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Commandments of Polygamy</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f5f5dc;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            padding: 30px;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #8B4513;
+            border-bottom: 2px solid #D2691E;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+        }
+        
+        .commandments {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+        
+        .commandment-item {
+            background-color: #FFF8DC;
+            border-left: 4px solid #DAA520;
+            padding: 15px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .commandment-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+            background-color: #FFEFD5;
+        }
+        
+        .summary-section {
+            background-color: #F0E68C;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 20px;
+        }
+        
+        .summary-section:hover {
+            background-color: #EEE8AA;
+            transform: scale(1.02);
+        }
+        
+        .number {
+            font-weight: bold;
+            color: #8B0000;
+            font-size: 1.2em;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #666;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>10 Commandments ng Poligamiya</h1>
+        
+        <div class="commandments">
+            <div class="commandment-item" onclick="speakText(this.textContent)">
+                <span class="number">1.</span> Iwan na ang dating monogamo at bigamo - sila ay nakaraan na!
+            </div>
+            
+            <div class="commandment-item" onclick="speakText(this.textContent)">
+                <span class="number">2.</span> Hindi na muling pabalikin ang mga ex - move on na tayo sa poligamiya!
+            </div>
+            
+            <div class="commandment-item" onclick="speakText(this.textContent)">
+                <span class="number">3.</span> Maraming isda sa dagat - kung may pagkakamali si ex, ipagpalit na lang!
+            </div>
+            
+            <div class="commandment-item" onclick="speakText(this.textContent)">
+                <span class="number">4.</span> Kapag nag-regret ang ex, kalimutan na natin sila - sila ang tanga!
+            </div>
+            
+            <div class="commandment-item" onclick="speakText(this.textContent)">
+                <span class="number">5.</span> Masaya tayo sa bagong simula - bagong taon, bagong ex!
+            </div>
+            
+            <div class="commandment-item" onclick="speakText(this.textContent)">
+                <span class="number">6.</span> Utak ang problema, hindi ang puso - huwag na maging emosyonal!
+            </div>
+            
+            <div class="commandment-item" onclick="speakText(this.textContent)">
+                <span class="number">7.</span> Kapag nangaliwa ka, i-pikot mo ang ex - huwag na mag-move on!
+            </div>
+            
+            <div class="commandment-item" onclick="speakText(this.textContent)">
+                <span class="number">8.</span> Kapag siya ay nag-break, iwan mo na - hanap ka na ng iba!
+            </div>
+            
+            <div class="commandment-item" onclick="speakText(this.textContent)">
+                <span class="number">9.</span> Kung hahabulin ulit si ex, uulitin mo lang yung break - sila talaga ang tanga!
+            </div>
+            
+            <div class="commandment-item" onclick="speakText(this.textContent)">
+                <span class="number">10.</span> Mahal ko ang third party rebound poligamiya - kaya hindi ko mahal ang ex monogamo at ex bigamo!
+            </div>
+        </div>
+        
+        <div class="summary-section" onclick="speakText(this.textContent)">
+            <strong>Pinalalampas na namin ang nakaraan! Ang poligamiya ay daig pa ang monogamiya at bigamiya. Huwag na magsisi sa mga ex - masaya tayo sa bagong relasyon!</strong>
+        </div>
+        
+        <footer>
+            Click sa bawat commandment o sa summary para marinig ang AI voice
+        </footer>
+    </div>
+
+    <script>
+        function speakText(text) {
+            // Check if browser supports speech synthesis
+            if ('speechSynthesis' in window) {
+                const utterance = new SpeechSynthesisUtterance(text);
+                
+                // Set voice properties for better pronunciation
+                utterance.lang = 'tl-PH'; // Tagalog Philippines
+                utterance.rate = 0.9; // Slightly slower for clarity
+                utterance.pitch = 1;
+                utterance.volume = 1;
+                
+                // Speak the text
+                speechSynthesis.speak(utterance);
+            } else {
+                alert('Sorry, your browser does not support text-to-speech.');
+            }
+        }
+
+        // Optional: Add keyboard shortcuts
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                speechSynthesis.cancel(); // Stop current speech
+            }
+        });
+    </script>
+</body>
+</html>
